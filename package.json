@@ -1,0 +1,41 @@
+{
+  "name": "remotion-examples",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "remotion studio",
+    "dev": "vite",
+    "build": "remotion render",
+    "build:react": "vite build",
+    "preview": "vite preview",
+    "render": "remotion render MyComposition out/video.mp4",
+    "upgrade": "remotion upgrade",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@remotion/animation-utils": "4.0.267",
+    "@remotion/captions": "4.0.267",
+    "@remotion/cli": "4.0.267",
+    "@remotion/layout-utils": "4.0.267",
+    "@remotion/media-parser": "4.0.267",
+    "@remotion/media-utils": "4.0.267",
+    "@remotion/player": "4.0.267",
+    "@remotion/shapes": "4.0.267",
+    "@remotion/transitions": "4.0.267",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "remotion": "4.0.267"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.3",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.9.2",
+    "vite": "^6.0.0"
+  }
+}
